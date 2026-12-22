@@ -4,7 +4,7 @@ import os
 from functools import lru_cache
 from langchain_openai import ChatOpenAI
 
-ROOT = Path(__file__).resolve().parents()
+ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(ROOT / '.env')
 
 
